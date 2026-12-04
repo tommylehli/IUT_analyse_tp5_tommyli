@@ -1,0 +1,8 @@
+Acteurs: Administration, Professeur, Candidat
+Précondition: Le dossier de candidature 
+Scénario principal:
+	-Système enregistre le résultat de l'évalution
+	-Il y a plusieurs traitement possible:
+		-Dossier non-retenu: lettre de refus envoyé
+		-Admission Directe: l'administration prévient le candidat
+		-Admission avec entretien: convoque candidat pour entretien, après entretien professeur décide le résultat et l'administration répond.
